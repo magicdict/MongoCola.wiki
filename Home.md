@@ -1,5 +1,5 @@
-## English Version UserGuard is Ready
-English Version UserGuard is ready now
+## English Version UserGuide is Ready
+English Version UserGuide is ready now
 
 [UserGuard](http://www.magicdict.com/userguard/index.htm)
 
